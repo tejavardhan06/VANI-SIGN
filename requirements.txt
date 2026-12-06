@@ -1,0 +1,6 @@
+# External Python packages (install with: python -m pip install -r requirements.txt)
+mediapipe==0.10.21
+numpy>=1.26,<2
+opencv-contrib-python>=4.8,<4.12
+Pillow>=10,<13
+
